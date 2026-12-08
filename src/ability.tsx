@@ -4,7 +4,7 @@ import json2md from "json2md";
 import groupBy from "lodash.groupby";
 import { useMemo } from "react";
 import { fetchAbilities } from "./api";
-import { getLocalizedName, matchesSearch } from "./utils";
+import { fixFlavorText, getLocalizedName, matchesSearch } from "./utils";
 
 export default function PokeAbilities(props: {
   arguments: { search?: string };
@@ -71,6 +71,10 @@ export default function PokeAbilities(props: {
                         {
                           p:
                             ability.abilityeffecttexts[0]?.effect ||
+                            ability.abilityeffecttexts[0]?.short_effect ||
+                            fixFlavorText(
+                              ability.abilityflavortexts?.[0]?.flavor_text,
+                            ) ||
                             "No description available.",
                         },
                       ])}
