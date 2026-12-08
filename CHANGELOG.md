@@ -1,9 +1,11 @@
 # Pokédex Changelog
 
-## [Polyglot Pokédex] - {PR_MERGE_DATE}
+## [Mega Polyglot] - {PR_MERGE_DATE}
 
 - Fixed the search argument (quick search from the root) matching only English names: it now also matches names in the selected language, ignoring accents and hyphens (e.g. `Salamèche` or `salameche`).
 - Added descriptions for newer moves and abilities (Gen 8+) by falling back to their in-game flavor text when no effect text is available.
+- Showed the new Mega Evolutions from Pokémon Legends: Z-A and Pokémon Champions in Pokémon forms, including Mega Garchomp Z and Original Color Mega Magearna, and fixed the official artwork of Mega Magearna and Floette's forms.
+- Sorted the **Move reminder** and **Train** learnset sections by move name.
 
 ## [PokéMart & GO] - 2026-10-06
 
