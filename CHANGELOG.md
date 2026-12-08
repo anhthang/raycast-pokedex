@@ -1,5 +1,9 @@
 # Pokédex Changelog
 
+## [Polyglot Pokédex] - {PR_MERGE_DATE}
+
+- Fixed the search argument (quick search from the root) matching only English names: it now also matches names in the selected language, ignoring accents and hyphens (e.g. `Salamèche` or `salameche`).
+
 ## [PokéMart & GO] - 2026-10-06
 
 - Added **Prices** to the Items command, showing buy/sell values for each item.

@@ -9,7 +9,7 @@ import Descriptions from "./components/description";
 import MoveMetadata from "./components/metadata/move";
 import MoveLearnset from "./components/move_learnset";
 import TypeDropdown from "./components/type_dropdown";
-import { getLocalizedName } from "./utils";
+import { getLocalizedName, matchesSearch } from "./utils";
 
 export default function PokeMoves(props: { arguments?: { search?: string } }) {
   const { search } = props.arguments || {};
@@ -40,7 +40,7 @@ export default function PokeMoves(props: { arguments?: { search?: string } }) {
 
     if (search) {
       listing = listing.filter((m) =>
-        m.name.toLowerCase().includes(search.toLowerCase()),
+        matchesSearch(search, m.name, getLocalizedName(m.movenames, m.name)),
       );
     }
 

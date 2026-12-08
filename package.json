@@ -263,10 +263,10 @@
     }
   ],
   "dependencies": {
-    "@raycast/api": "^2.12.1",
+    "@raycast/api": "^2.15.1",
     "@raycast/utils": "^2.3.3",
-    "axios": "^1.21.1",
-    "json2md": "^2.0.3",
+    "axios": "^1.22.0",
+    "json2md": "^2.0.4",
     "lodash.debounce": "^4.0.8",
     "lodash.groupby": "^4.6.0",
     "lodash.orderby": "^4.6.0",
@@ -281,9 +281,9 @@
     "@types/lodash.orderby": "^4.6.9",
     "@types/lodash.shuffle": "^4.2.9",
     "@types/lodash.uniqby": "^4.7.9",
-    "@types/react": "^19.3.0",
-    "eslint": "^10.15.0",
-    "prettier": "^3.10.1"
+    "@types/react": "^19.3.3",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.2"
   },
   "scripts": {
     "build": "ray build",
