@@ -40,6 +40,13 @@ declare namespace Preferences {
   export type Item = ExtensionPreferences & {}
 }
 
+declare namespace Preferences {
+  namespace Widgets {
+    export type PokemonOfTheDay = ExtensionPreferences & {}
+    export type WhosThatPokemon = ExtensionPreferences & {}
+  }
+}
+
 declare namespace Arguments {
   /** Arguments passed to the `pokemon` command */
   export type Pokemon = {

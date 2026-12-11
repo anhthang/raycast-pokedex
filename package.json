@@ -151,6 +151,11 @@
       "title": "Pokémon of the Day",
       "description": "Meet a new Pokémon every day, with its artwork, number and types.",
       "interval": "6h"
+    },
+    {
+      "name": "whos-that-pokemon",
+      "title": "Who's That Pokémon?",
+      "description": "Guess the Pokémon from its silhouette, then reveal it."
     }
   ],
   "preferences": [
